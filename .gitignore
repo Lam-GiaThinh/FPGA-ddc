@@ -1,0 +1,27 @@
+# ---- ModelSim ----
+sim/work/
+*.wlf
+transcript
+*.vstf
+modelsim.ini
+wlf*
+
+# ---- Quartus (generated; rebuilt on every compile) ----
+quartus/db/
+quartus/incremental_db/
+quartus/output_files/
+quartus/simulation/
+quartus/greybox_tmp/
+quartus/*.qws
+quartus/*.bak
+quartus/*_assignment_defaults.qdf
+quartus/c5_pin_model_dump.txt
+quartus/PLLJ_PLLSPE_INFO.txt
+
+# ---- MATLAB ----
+*.asv
+*.m~
+
+# ---- Windows ----
+Thumbs.db
+desktop.ini

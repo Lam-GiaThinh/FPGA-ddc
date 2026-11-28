@@ -1,0 +1,10 @@
+=== DDC hardware results ===
+Bit-exact check   : 0 of 1056 samples differ (largest error 0 LSB)
+Samples analyzed  : 1024 at 12.5 MS/s (first 32 dropped as FIR start-up)
+Tone              : 97.656 kHz (expected 97.656 kHz), -6.94 dBFS
+SFDR              : 51.2 dB (largest spur at +4902.6 kHz, DC excluded)
+SNR               : 61.4 dB (spur and DC excluded)
+SINAD             : 50.8 dB (noise + spur)
+Mirror image      : -63.3 dBc at -97.656 kHz (mostly NCO phase truncation)
+DC offset         : I = -1.07, Q = -0.63 LSB (-81.5 dBc)
+RESULT: PASS - hardware output matches the golden model bit for bit
