@@ -51,6 +51,18 @@ Test input: a 10.0977 MHz tone at 0.9 of full scale plus 2 LSB RMS noise, 8,448 
 | `tb_fir` | impulse, positive step, negative step (saturation) | PASS, 120 / 120 |
 | `tb_ddc` | full chain, 1,056 I/Q outputs vs. MATLAB | PASS, 0 mismatches |
 
+**NCO:** cos and −sin outputs, 90° apart, at 10 MHz
+
+![NCO waveform](docs/wave_nco.png)
+
+**FIR:** impulse response, then saturation on the positive and negative steps
+
+![FIR waveform](docs/wave_fir.png)
+
+**Full DDC:** 10.1 MHz input in, 97.7 kHz I/Q out (Q lags I by 90°)
+
+![DDC waveform](docs/wave_ddc.png)
+
 ### 2. Spectral performance (measured on the hardware output by `analyze.m`)
 
 | Metric | Value | Note |
